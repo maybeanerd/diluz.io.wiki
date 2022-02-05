@@ -1,6 +1,4 @@
-## Welcome to the diluz.io wiki!
-
-### To add yourself, just follow these steps:
+## To add yourself, just follow these steps:
 
 1. Add your profile information in [/scripts/profiles](https://github.com/T0TProduction/diluz.io/tree/deploy/scripts/profiles) according to the format used in the existing examples
 2. Optionally add images to use to [/assets/images/profile/yourName](https://github.com/T0TProduction/diluz.io/tree/deploy/assets/images/profile)
